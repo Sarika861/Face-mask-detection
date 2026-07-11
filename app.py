@@ -1,6 +1,12 @@
 import gradio as gr
 import cv2
 import numpy as np
+
+
+print("OpenCV Version:", cv2.__version__)
+print("OpenCV File:", cv2.__file__)
+print("Cascade:", hasattr(cv2, "CascadeClassifier"))
+print(dir(cv2)[:20])
 from tensorflow.keras.models import load_model
 
 # Load the trained model
